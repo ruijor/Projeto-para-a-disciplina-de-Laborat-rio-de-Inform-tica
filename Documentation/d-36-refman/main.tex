@@ -1,0 +1,283 @@
+\documentclass[a4paper, 12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[portuguese]{babel}
+\usepackage{graphicx}
+\usepackage[T1]{fontenc}
+\usepackage{blindtext}
+\usepackage{tensor}
+\usepackage{setspace}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{indentfirst}
+\usepackage{floatrow}
+
+\begin{document}
+
+%===================== Capa ====================================
+
+\begin{center}
+    \includegraphics[scale=0.25]{IPCA-Logo.png}
+    
+    \Large \textbf{Laboratórios de Informática}
+    
+    \vspace{3 cm}
+    \Large \textbf{Trabalho Prático}
+
+    \vspace{4.5 cm}
+    \Large \textbf{Rui Carvalho, 23006}
+    
+    \vspace{0.5 cm}
+    \Large \textbf{Francisco Lemos, 22531}
+
+    \vspace{0.5 cm}
+    \Large \textbf{João Gonçalves, 23131}
+    
+\end{center}
+\maketitle
+%==============================================================
+
+%============================ Índice ==========================
+\newpage
+\tableofcontents
+%==============================================================
+
+%============================ Íntrodução ======================
+\newpage
+\section{Introdução}
+Neste trabalho, surge a necessidade de desenvolver uma aplicação informática que apoie alimentação saudável, proporcionando um meio eficaz para controlar e monitorizar a realização de uma dieta equilibrada. O enfoque deste projeto é a manipulação de dados de pacientes em gabinetes de nutrição, com a aplicação do paradigma de programação imperativa, utilizando a linguagem C. Além disso, o trabalho visa promover a familiarização com a linha de comandos shell bash no sistema operativo Linux, proporcionando aos alunos uma experiência prática e avançada nesse ambiente. Assim, este projeto não se limita a abordar aspetos técnicos da programação, mas também busca desenvolver competências práticas e essenciais para a colaboração eficaz em ambientes de desenvolvimento de software.
+
+%==============================================================
+
+%============================ Desenvolvimento ======================
+\newpage
+\section{Programa}
+
+\subsection{Menu Inicial}
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.9]{Menu_Inicial.PNG}
+  \caption{Menu Inicial}
+  \label{fig:menu}
+\end{figure}
+
+O Utilizador após abrir o programa depara-se com o menu inicial como se pode ver na Figura~\ref{fig:menu}, depois o mesmo pode escolher a opção que pretende.
+
+\subsection{Adicionar Pacientes}
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{Adc_Pacientes.PNG}
+  \caption{Adicionar Pacientes}
+  \label{fig:adc_pacientes}
+\end{figure}
+
+Caso o utilizador escolha a 1. opção “Adicionar Pacientes” irá aparecer os dados que deve preencher, esses dados são: o Nome e o número de telemóvel como podemos ver na Figura~\ref{fig:adc_pacientes}. Após colocar os dados corretamente, o programa irá apresentar uma mensagem de sucesso e após pressionar “Enter” o utilizador irá voltar para o menu inicial, e os dados do Cliente ficaram guardados na base de dados.
+
+\subsection{Remover Paciente}
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{Remover_Clientes.PNG}
+  \caption{Remover Clientes}
+  \label{fig:remover_paciente}
+\end{figure}
+
+Caso o utilizador escolha a 2ª opção “Remover Paciente”, o utilizador deverá colocar o número do Cliente para o eliminar da base de dados e caso insira o número correto do Cliente, os dados do mesmo irão ser removidos.
+
+\subsection{Editar Paciente}
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.9]{Editar_Paci.PNG}
+  \caption{Editar Pacientes}
+  \label{fig:editar_paciente}
+\end{figure}
+
+Basta colocar o numero correto do Cliente que pretende para poder editar os dados.
+
+\subsection{Vêr Pacientes}
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.9]{Ver_Paci.PNG}
+  \caption{Vêr Pacientes}
+  \label{fig:ver_pacientes}
+\end{figure}
+
+\vspace{0.8 cm}
+Basta o utilizador colocar novamente o número do Cliente que poderá vêr os dados do Paciente.
+
+\subsection{Adicionar Alimento}
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.9]{Adc_Alimentos.PNG}
+  \caption{Adicionar Alimento}
+  \label{fig:adc_alimento}
+\end{figure}
+
+\vspace{0.8 cm}
+Basta o utilizador colocar novamente o número do Cliente que poderá adicionar as refeições e os alimentos que o Paciente normalmente come junto com as calorias e a data.
+
+\subsection{Adicionar Plano Nutricional}
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.9]{Adc_Plano_Nutri.PNG}
+  \caption{Adicionar Plano Nutricional}
+  \label{fig:adc_plano_nutricional}
+\end{figure}
+
+\vspace{0.8 cm}
+Basta o utilizador colocar novamente o número do Cliente que poderá adicionar corretamente o Plano de treino para o Paciente, ele pode colocar a data de inicio e fim do plano, as refeições, e o número máximo e mínimo de calorias.
+
+\subsection{Ver Pacientes que passaram certas calorias}
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.9]{Ver_Paci_Calo.PNG}
+  \caption{Ver Pacientes que passaram certas calorias}
+  \label{fig:ver_pacientes_calorias}
+\end{figure}
+
+\vspace{0.8 cm}
+Basta colocar as datas de inicio e fim, e as calorias que pretende para ver quantas pessoas passaram o limite de calorias.
+
+\subsection{Listar Pacientes Fora de calorias}
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.9]{Listar_Pacientes_Fora_calorias.PNG}
+  \caption{Listar Pacientes Fora de calorias}
+  \label{fig:listar_fora_calorias}
+\end{figure}
+
+\vspace{0.8 cm}
+Após inserir a data correta irá aparecer todas as alimentações fora de calorias de acordo com as calorias máximas e minimas dentro dos prazos das datas do plano alimentar.
+
+\subsection{Listar Planos por paciente}
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.9]{Listar_Planos_Paciente.PNG}
+  \caption{Listar Planos por paciente}
+  \label{fig:resultado_listar_planos}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.9]{Resultado_Listar_Planos.PNG}
+  \caption{Resultado Listar Planos por paciente}
+  \label{fig:resultado_listar_planos}
+\end{figure}
+
+\vspace{0.8 cm}
+Após inserir os dados corretos poderá vêr o plano alimentar do paciente.
+
+\subsection{Média de calorias dos Pacientes}
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.9]{Média_calorias_Pacientes.PNG}
+  \caption{Média de calorias dos Pacientes}
+  \label{fig:media_calorias}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.9]{Resultado_Média_calorias_Pacientes.PNG}
+  \caption{Resultado Média de calorias dos Pacientes}
+  \label{fig:resultado_media_calorias}
+\end{figure}
+
+\vspace{0.8 cm}
+Após inserir as datas que pretende o utilizador poderá ver a média de calorias que consumiu.
+
+\subsection{Tabela de Informações}
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.4]{tabela.png}
+  \caption{Tabela de Informações}
+  \label{fig:tabela_informacoes}
+\end{figure}
+
+\vspace{0.8 cm}  
+Tabela onde contém todos os planos alimentares de todos os pacientese o consumo dentro do tempo do Plano.
+
+\subsection{Comando -help}
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.3]{-help.PNG}
+  \caption{Execuçao do comando -help}
+  \label{fig:-help}
+\end{figure}
+
+\vspace{0.8 cm}  
+Ao executar o comando -help irá mostrar os 3 comandos disponiveis no programa.
+
+\subsection{Comando -bin}
+\begin{center}
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.3]{-bin.PNG}
+  \caption{Execuçao do comando -bin}
+  \label{fig:-help}
+\end{figure}
+\end{center}
+
+\begin{center}
+  \begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.3]{ficheirodat.png}
+    \caption{Ficheiro .dat}
+    \label{fig:ficheirodat}
+  \end{figure}
+\end{center}
+
+\vspace{0.8 cm}  
+Ao executar o comando -bin e em seguida meter um dos seguintes ficheiros (clientes.dat / alimentos.dat / plano.dat) o programa vai ler um desses ficheiros que está em linguagem maquina e apresentar os mesmos na shell.
+
+\subsection{Comando -tab}
+\begin{center}
+\begin{figure}[H]
+  \centering
+  \includegraphics[scale=0.3]{-tab.PNG}
+  \caption{Execuçao do comando -tab}
+  \label{fig:-tab}
+\end{figure}
+\end{center}
+
+\begin{center}
+  \begin{figure}[H]
+    \centering
+    \includegraphics[scale=0.3]{ficheirotab.png}
+    \caption{Ficheiro com informaçao dividida por tabs}
+    \label{fig:ficheirodat}
+  \end{figure}
+\end{center}
+
+\vspace{0.8 cm}  
+Ao executar o comando -tab e em seguida meter um dos seguintes ficheiros (clienteTab.txt / AlimentosTab.txt / PlanoTab.txt) o programa vai ler um desses ficheiros que está dividido por tabs e apresentar os mesmos na shell.
+
+%==============================================================
+
+%=========================== Doxygen =========================
+\newpage
+\section{Doxygen}
+\subsection{O que é?}
+O Doxygen é uma ferramenta de documentação de código-fonte amplamente utilizada em projetos de software. Ele automatiza o processo de geração de documentação a partir de comentários no código-fonte, permitindo aos desenvolvedores criar documentação clara e legível automaticamente. O Doxygen suporta várias linguagens de programação e gera documentação em diversos formatos, como HTML e LaTeX. Além de documentar funções e classes, o Doxygen também pode criar diagramas de classe e gráficos de chamadas, facilitando a compreensão e manutenção do código.
+
+\subsection{como utilizamos o Doxygen?}
+Primeiramente usei o comando "sudo apt-get install doxygen" na shell para instalar o doxygen na máquina virtual.
+Em seguida no código comentei com a seguinte semantica
+/**
+* ... Comentário ...
+*/
+Depois de comentar o código meti o comando "doxygen –g Doc" na shell para gerar um ficheiro "Doc" que foi usado para configurar o Doxygen do nosso projeto.
+
+Para terminar nós usamos o comando "doxygen Doc" para gerar uma pasta HTML e uma LATEX com a documentaçao do software, para converter o LATEX em pdf usamos o site OverLeaf.
+
+
+
+%==============================================================
+
+%=========================== Conclusão =========================
+\newpage
+
+\section{Conclusão}
+Ao longo da execução deste projeto, não apenas aprimoraramos as nossas habilidades técnicas em programação e manipulação de dados, mas também desenvolvemos competências fundamentais para trabalhar de forma colaborativa. A escolha cuidadosa de ferramentas, como sistemas de gestão de versões, automação de tarefas de desenvolvimento e o uso da linha de comandos shell bash, visa proporcionar-nos uma experiência abrangente em todas as fases do ciclo de vida do desenvolvimento de software.
+
+Além disso, Este projeto vai além da simples aplicação de conhecimentos técnicos, ele promove uma abordagem abrangente ao desenvolvimento de software, incentivando práticas que não só otimizam a eficiência do projeto, mas também elevam a qualidade final da solução proposta.
+
+%==============================================================
+
+\end{document}
